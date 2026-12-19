@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: cont-1
-          image: modasai/k8sfirst:db
+          image: modasai/k8sfirst:db-14
           ports:
             - containerPort: 3306
       imagePullSecrets:
